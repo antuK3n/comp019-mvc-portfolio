@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<section class="container section narrow">
+    <h1 class="page-title">Contact</h1>
+    <p class="page-lead">Have a project in mind or just want to say hi? Send a message.</p>
+
+    @* Front-end only: this form has no back-end logic (Activity 4 requirement). *@
+    <form class="contact-form" onsubmit="return false;">
+        <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your name" />
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="you@example.com" />
+        </div>
+        <div class="mb-3">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject" placeholder="What's this about?" />
+        </div>
+        <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note">This is a front-end demo form — it does not actually send anything.</p>
+    </form>
+</section>

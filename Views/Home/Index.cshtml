@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero">
+    <div class="hero-inner">
+        <p class="hero-kicker">photography</p>
+        <h1 class="hero-name">ken mondragon</h1>
+        <p class="hero-sub">Capturing quiet moments, skies, and the spaces in between.</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" asp-controller="Home" asp-action="Gallery">View Gallery</a>
+            <a class="btn btn-outline" asp-controller="Home" asp-action="Contact">Get in touch</a>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <h3 class="feature-title">Landscapes</h3>
+            <p class="feature-text">Wide horizons, mountains, and the colors of golden hour.</p>
+        </div>
+        <div class="col-md-4">
+            <h3 class="feature-title">Portraits</h3>
+            <p class="feature-text">Honest, natural-light portraits that tell a story.</p>
+        </div>
+        <div class="col-md-4">
+            <h3 class="feature-title">Street</h3>
+            <p class="feature-text">Everyday life, framed in passing light and motion.</p>
+        </div>
+    </div>
+</section>
